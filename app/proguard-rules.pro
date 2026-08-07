@@ -1,0 +1,2 @@
+-keep class com.example.wordle.** { *; }
+-dontwarn com.example.wordle.**

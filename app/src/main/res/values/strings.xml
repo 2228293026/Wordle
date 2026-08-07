@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Wordle</string>
+    <string name="congrats">恭喜！</string>
+    <string name="game_over">游戏结束</string>
+</resources>

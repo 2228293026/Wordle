@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:layout_marginBottom="12dp">
+
+            <TextView android:text="场次"
+                android:textColor="#FFFFFF" android:textSize="16sp"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center"/>
+
+            <TextView android:text="胜率"
+                android:textColor="#FFFFFF" android:textSize="16sp"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center"/>
+
+            <TextView android:text="连胜"
+                android:textColor="#FFFFFF" android:textSize="16sp"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center"/>
+
+            <TextView android:text="顶峰"
+                android:textColor="#FFFFFF" android:textSize="16sp"
+                android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:gravity="center"/>
+        </LinearLayout>
+
+        <!-- 分布柱形图 -->
+        <LinearLayout
+            android:id="@+id/distribution_container"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

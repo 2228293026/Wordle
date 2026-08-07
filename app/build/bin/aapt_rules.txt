@@ -1,0 +1,2 @@
+# Referenced at /storage/emulated/0/AideProjects/Wordle/app/build/bin/injected/AndroidManifest.xml:24
+-keep class com.example.wordle.MainActivity { <init>(); }

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- API 19 兜底主题：老设备不崩，新设备被 values-v21 覆盖为 Material -->
+    <style name="AppTheme" parent="@android:style/Theme.Holo.NoActionBar">
+        <item name="android:windowBackground">#121213</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+    </style>
+</resources>

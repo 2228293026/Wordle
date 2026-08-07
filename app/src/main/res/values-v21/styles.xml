@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- API 21+ 使用 Material 深色主题（现代 UI） -->
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#121213</item>
+        <item name="android:textColorPrimary">#FFFFFF</item>
+        <item name="android:statusBarColor">#121213</item>
+        <item name="android:navigationBarColor">#121213</item>
+        <item name="android:colorAccent">#6AAA64</item>
+    </style>
+</resources>

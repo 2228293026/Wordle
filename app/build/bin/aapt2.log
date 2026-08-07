@@ -1,0 +1,4 @@
+class com.aide.ui.build.android.AaptService$b
+merged: com.aide.ui.build.android.AaptService$b@38cac73
+aapt2 call compile 223 ms
+aapt2 call link 414ms
